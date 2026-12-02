@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:37:56",
+  "generated_at": "2026-12-02T15:13:50",
   "base_file": "/home/runner/work/airfarepriceindex/airfarepriceindex/data/base_day.txt",
   "target_file": "/home/runner/work/airfarepriceindex/airfarepriceindex/dashboard/target_day.txt",
   "json_output_file": "/home/runner/work/airfarepriceindex/airfarepriceindex/dashboard/apix_output.json",
@@ -28,25 +28,25 @@
   },
   "target_medians": {
     "Delhi - Bombay": {
-      "T_plus_1": 19716,
-      "T_plus_15": 11559,
-      "T_plus_7": 12384,
-      "T_plus_30": 11505,
-      "T_plus_45": 9488.5
+      "T_plus_7": 11711,
+      "T_plus_1": 21251,
+      "T_plus_15": 11775,
+      "T_plus_45": 10221,
+      "T_plus_30": 12765
     },
     "Delhi - Bengaluru": {
-      "T_plus_1": 22323.5,
-      "T_plus_7": 14479,
-      "T_plus_15": 13469.5,
-      "T_plus_30": 13704,
-      "T_plus_45": 11867
+      "T_plus_1": 24841,
+      "T_plus_7": 14790,
+      "T_plus_15": 13756,
+      "T_plus_30": 15299,
+      "T_plus_45": 13288.5
     },
     "Calcutta - Bombay": {
-      "T_plus_1": 32169,
+      "T_plus_1": 28079,
       "T_plus_7": 19382,
-      "T_plus_30": 15924,
-      "T_plus_15": 17552,
-      "T_plus_45": 16065.5
+      "T_plus_30": 17337,
+      "T_plus_15": 18437,
+      "T_plus_45": 16006
     }
   },
   "window_weights": {
@@ -62,120 +62,120 @@
     "Calcutta - Bombay": 0.3
   },
   "route_level_apix": {
-    "Delhi - Bengaluru": 153.194749,
-    "Delhi - Bombay": 183.027676,
-    "Calcutta - Bombay": 190.93635
+    "Delhi - Bengaluru": 162.11945,
+    "Delhi - Bombay": 187.530273,
+    "Calcutta - Bombay": 194.66624
   },
   "route_details": {
     "Delhi - Bengaluru": {
       "route_weight": 0.3,
       "active_window_weight": 1.0,
-      "route_level_apix": 153.194749,
+      "route_level_apix": 162.11945,
       "windows": {
         "T_plus_45": {
           "weight": 0.15,
           "base_median_price": 10048,
-          "target_median_price": 11867,
-          "price_relativity": 118.103105,
-          "weighted_contribution": 17.715466
+          "target_median_price": 13288.5,
+          "price_relativity": 132.250199,
+          "weighted_contribution": 19.83753
         },
         "T_plus_30": {
           "weight": 0.2,
           "base_median_price": 8829,
-          "target_median_price": 13704,
-          "price_relativity": 155.215766,
-          "weighted_contribution": 31.043153
+          "target_median_price": 15299,
+          "price_relativity": 173.281232,
+          "weighted_contribution": 34.656246
         },
         "T_plus_15": {
           "weight": 0.3,
           "base_median_price": 9286,
-          "target_median_price": 13469.5,
-          "price_relativity": 145.051691,
-          "weighted_contribution": 43.515507
+          "target_median_price": 13756,
+          "price_relativity": 148.13698,
+          "weighted_contribution": 44.441094
         },
         "T_plus_7": {
           "weight": 0.3,
           "base_median_price": 8609,
-          "target_median_price": 14479,
-          "price_relativity": 168.184458,
-          "weighted_contribution": 50.455337
+          "target_median_price": 14790,
+          "price_relativity": 171.796957,
+          "weighted_contribution": 51.539087
         },
         "T_plus_1": {
           "weight": 0.05,
           "base_median_price": 10665.5,
-          "target_median_price": 22323.5,
-          "price_relativity": 209.305705,
-          "weighted_contribution": 10.465285
+          "target_median_price": 24841,
+          "price_relativity": 232.90985,
+          "weighted_contribution": 11.645492
         }
       }
     },
     "Delhi - Bombay": {
       "route_weight": 0.4,
       "active_window_weight": 1.0,
-      "route_level_apix": 183.027676,
+      "route_level_apix": 187.530273,
       "windows": {
         "T_plus_45": {
           "weight": 0.15,
           "base_median_price": 6684,
-          "target_median_price": 9488.5,
-          "price_relativity": 141.958408,
-          "weighted_contribution": 21.293761
+          "target_median_price": 10221,
+          "price_relativity": 152.917415,
+          "weighted_contribution": 22.937612
         },
         "T_plus_30": {
           "weight": 0.2,
           "base_median_price": 6530,
-          "target_median_price": 11505,
-          "price_relativity": 176.18683,
-          "weighted_contribution": 35.237366
+          "target_median_price": 12765,
+          "price_relativity": 195.482389,
+          "weighted_contribution": 39.096478
         },
         "T_plus_15": {
           "weight": 0.3,
           "base_median_price": 6530,
-          "target_median_price": 11559,
-          "price_relativity": 177.013783,
-          "weighted_contribution": 53.104135
+          "target_median_price": 11775,
+          "price_relativity": 180.321593,
+          "weighted_contribution": 54.096478
         },
         "T_plus_7": {
           "weight": 0.3,
           "base_median_price": 6373,
-          "target_median_price": 12384,
-          "price_relativity": 194.319787,
-          "weighted_contribution": 58.295936
+          "target_median_price": 11711,
+          "price_relativity": 183.759611,
+          "weighted_contribution": 55.127883
         },
         "T_plus_1": {
           "weight": 0.05,
           "base_median_price": 6530,
-          "target_median_price": 19716,
-          "price_relativity": 301.929556,
-          "weighted_contribution": 15.096478
+          "target_median_price": 21251,
+          "price_relativity": 325.436447,
+          "weighted_contribution": 16.271822
         }
       }
     },
     "Calcutta - Bombay": {
       "route_weight": 0.3,
       "active_window_weight": 1.0,
-      "route_level_apix": 190.93635,
+      "route_level_apix": 194.66624,
       "windows": {
         "T_plus_45": {
           "weight": 0.15,
           "base_median_price": 12915,
-          "target_median_price": 16065.5,
-          "price_relativity": 124.394115,
-          "weighted_contribution": 18.659117
+          "target_median_price": 16006,
+          "price_relativity": 123.933411,
+          "weighted_contribution": 18.590012
         },
         "T_plus_30": {
           "weight": 0.2,
           "base_median_price": 9138,
-          "target_median_price": 15924,
-          "price_relativity": 174.261326,
-          "weighted_contribution": 34.852265
+          "target_median_price": 17337,
+          "price_relativity": 189.724228,
+          "weighted_contribution": 37.944846
         },
         "T_plus_15": {
           "weight": 0.3,
           "base_median_price": 9348,
-          "target_median_price": 17552,
-          "price_relativity": 187.762088,
-          "weighted_contribution": 56.328626
+          "target_median_price": 18437,
+          "price_relativity": 197.229354,
+          "weighted_contribution": 59.168806
         },
         "T_plus_7": {
           "weight": 0.3,
@@ -187,16 +187,16 @@
         "T_plus_1": {
           "weight": 0.05,
           "base_median_price": 9584,
-          "target_median_price": 32169,
-          "price_relativity": 335.653172,
-          "weighted_contribution": 16.782659
+          "target_median_price": 28079,
+          "price_relativity": 292.97788,
+          "weighted_contribution": 14.648894
         }
       }
     }
   },
   "active_route_weight": 1.0,
-  "daily_apix": 176.4504,
-  "price_change_from_base_percent": 76.4504,
+  "daily_apix": 182.047816,
+  "price_change_from_base_percent": 82.047816,
   "direction": "rose",
   "warnings": []
 }
