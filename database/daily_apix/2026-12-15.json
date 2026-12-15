@@ -1,0 +1,29 @@
+{
+  "table": "daily_apix",
+  "schema": [
+    "date",
+    "frequency",
+    "apix_value",
+    "base_period_used"
+  ],
+  "rows": [
+    {
+      "date": "2026-12-15",
+      "frequency": "daily",
+      "apix_value": 179.685194,
+      "base_period_used": "data/base_day.txt"
+    },
+    {
+      "date": "2026-12-15",
+      "frequency": "weekly",
+      "apix_value": 190.185986,
+      "base_period_used": "data/base_day.txt"
+    },
+    {
+      "date": "2026-12-15",
+      "frequency": "monthly",
+      "apix_value": 186.623153,
+      "base_period_used": "data/base_day.txt"
+    }
+  ]
+}
