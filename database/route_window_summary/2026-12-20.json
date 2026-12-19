@@ -1,0 +1,117 @@
+{
+  "table": "route_window_summary",
+  "schema": [
+    "date",
+    "route",
+    "booking_window",
+    "representative_price",
+    "sample_size"
+  ],
+  "rows": [
+    {
+      "date": "2026-12-20",
+      "route": "DEL-BOM",
+      "booking_window": "T_plus_15",
+      "representative_price": 12840.0,
+      "sample_size": 155
+    },
+    {
+      "date": "2026-12-20",
+      "route": "DEL-BOM",
+      "booking_window": "T_plus_7",
+      "representative_price": 15615.0,
+      "sample_size": 155
+    },
+    {
+      "date": "2026-12-20",
+      "route": "DEL-BOM",
+      "booking_window": "T_plus_1",
+      "representative_price": 15311.5,
+      "sample_size": 156
+    },
+    {
+      "date": "2026-12-20",
+      "route": "DEL-BOM",
+      "booking_window": "T_plus_45",
+      "representative_price": 9682.0,
+      "sample_size": 156
+    },
+    {
+      "date": "2026-12-20",
+      "route": "DEL-BOM",
+      "booking_window": "T_plus_30",
+      "representative_price": 8795.5,
+      "sample_size": 156
+    },
+    {
+      "date": "2026-12-20",
+      "route": "DEL-BLR",
+      "booking_window": "T_plus_1",
+      "representative_price": 16875.0,
+      "sample_size": 144
+    },
+    {
+      "date": "2026-12-20",
+      "route": "DEL-BLR",
+      "booking_window": "T_plus_15",
+      "representative_price": 17306.0,
+      "sample_size": 143
+    },
+    {
+      "date": "2026-12-20",
+      "route": "DEL-BLR",
+      "booking_window": "T_plus_7",
+      "representative_price": 16798.0,
+      "sample_size": 144
+    },
+    {
+      "date": "2026-12-20",
+      "route": "DEL-BLR",
+      "booking_window": "T_plus_30",
+      "representative_price": 13368.0,
+      "sample_size": 143
+    },
+    {
+      "date": "2026-12-20",
+      "route": "DEL-BLR",
+      "booking_window": "T_plus_45",
+      "representative_price": 12461.0,
+      "sample_size": 140
+    },
+    {
+      "date": "2026-12-20",
+      "route": "CCU-BOM",
+      "booking_window": "T_plus_1",
+      "representative_price": 19572.0,
+      "sample_size": 117
+    },
+    {
+      "date": "2026-12-20",
+      "route": "CCU-BOM",
+      "booking_window": "T_plus_30",
+      "representative_price": 16651.0,
+      "sample_size": 130
+    },
+    {
+      "date": "2026-12-20",
+      "route": "CCU-BOM",
+      "booking_window": "T_plus_7",
+      "representative_price": 19744.0,
+      "sample_size": 107
+    },
+    {
+      "date": "2026-12-20",
+      "route": "CCU-BOM",
+      "booking_window": "T_plus_15",
+      "representative_price": 22423.0,
+      "sample_size": 139
+    },
+    {
+      "date": "2026-12-20",
+      "route": "CCU-BOM",
+      "booking_window": "T_plus_45",
+      "representative_price": 16458.0,
+      "sample_size": 127
+    }
+  ]
+}
