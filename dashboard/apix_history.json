@@ -349,14 +349,14 @@
   },
   {
     "date": "2026-12-22",
-    "generated_at": "2026-12-22T00:56:02",
-    "daily_apix": 167.322892,
-    "price_change_from_base_percent": 67.322892,
+    "generated_at": "2026-12-22T23:24:48",
+    "daily_apix": 174.666792,
+    "price_change_from_base_percent": 74.666792,
     "direction": "rose",
     "route_level_apix": {
-      "Delhi - Bengaluru": 147.898193,
-      "Delhi - Bombay": 164.818975,
-      "Calcutta - Bombay": 190.086147
+      "Delhi - Bengaluru": 147.999576,
+      "Delhi - Bombay": 175.563882,
+      "Calcutta - Bombay": 200.137888
     }
   }
 ]
