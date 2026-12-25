@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "generated_at": "2026-11-20T00:45:01",
-    "daily_apix": 195.939315,
-    "price_change_from_base_percent": 95.939315,
-    "direction": "rose",
-    "route_level_apix": {
-      "Delhi - Bengaluru": 182.590419,
-      "Delhi - Bombay": 200.175694,
-      "Calcutta - Bombay": 203.639706
-    }
-  },
-  {
     "date": "2026-11-21",
     "generated_at": "2026-11-21T23:30:27",
     "daily_apix": 190.458498,
@@ -357,6 +345,18 @@
       "Delhi - Bengaluru": 155.425332,
       "Delhi - Bombay": 200.298865,
       "Calcutta - Bombay": 193.308361
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "generated_at": "2026-12-25T23:06:29",
+    "daily_apix": 193.209046,
+    "price_change_from_base_percent": 93.209046,
+    "direction": "rose",
+    "route_level_apix": {
+      "Delhi - Bengaluru": 176.064528,
+      "Delhi - Bombay": 194.206699,
+      "Calcutta - Bombay": 209.023361
     }
   }
 ]
