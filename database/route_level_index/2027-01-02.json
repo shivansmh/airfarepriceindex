@@ -1,0 +1,29 @@
+{
+  "table": "route_level_index",
+  "schema": [
+    "date",
+    "route",
+    "route_level_index",
+    "explanation_text"
+  ],
+  "rows": [
+    {
+      "date": "2027-01-02",
+      "route": "DEL-BLR",
+      "route_level_index": 145.343859,
+      "explanation_text": null
+    },
+    {
+      "date": "2027-01-02",
+      "route": "DEL-BOM",
+      "route_level_index": 158.339596,
+      "explanation_text": null
+    },
+    {
+      "date": "2027-01-02",
+      "route": "CCU-BOM",
+      "route_level_index": 179.718948,
+      "explanation_text": null
+    }
+  ]
+}
